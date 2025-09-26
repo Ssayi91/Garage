@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TurboTune Pro — Precision. Performance. Perfection.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loading-screen">
+    <div class="gear gear-1">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="40" stroke="#FF6B35" stroke-width="8" fill="none"/>
+        <circle cx="50" cy="50" r="25" stroke="#FF6B35" stroke-width="8" fill="none"/>
+        <line x1="50" y1="10" x2="50" y2="20" stroke="#FF6B35" stroke-width="8"/>
+        <line x1="50" y1="80" x2="50" y2="90" stroke="#FF6B35" stroke-width="8"/>
+        <line x1="10" y1="50" x2="20" y2="50" stroke="#FF6B35" stroke-width="8"/>
+        <line x1="80" y1="50" x2="90" y2="50" stroke="#FF6B35" stroke-width="8"/>
+      </svg>
+    </div>
+    <div class="gear gear-2">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="40" stroke="#FF6B35" stroke-width="8" fill="none"/>
+        <circle cx="50" cy="50" r="25" stroke="#FF6B35" stroke-width="8" fill="none"/>
+        <line x1="50" y1="10" x2="50" y2="20" stroke="#FF6B35" stroke-width="8"/>
+        <line x1="50" y1="80" x2="50" y2="90" stroke="#FF6B35" stroke-width="8"/>
+        <line x1="10" y1="50" x2="20" y2="50" stroke="#FF6B35" stroke-width="8"/>
+        <line x1="80" y1="50" x2="90" y2="50" stroke="#FF6B35" stroke-width="8"/>
+      </svg>
+    </div>
+    <div class="gear gear-3">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="40" stroke="#FF6B35" stroke-width="8" fill="none"/>
+        <circle cx="50" cy="50" r="25" stroke="#FF6B35" stroke-width="8" fill="none"/>
+        <line x1="50" y1="10" x2="50" y2="20" stroke="#FF6B35" stroke-width="8"/>
+        <line x1="50" y1="80" x2="50" y2="90" stroke="#FF6B35" stroke-width="8"/>
+        <line x1="10" y1="50" x2="20" y2="50" stroke="#FF6B35" stroke-width="8"/>
+        <line x1="80" y1="50" x2="90" y2="50" stroke="#FF6B35" stroke-width="8"/>
+      </svg>
+    </div>
+    <h3>Warming up the engine...</h3>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-content">
+      <div class="logo">Turbo<span>Tune</span> Pro</div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="#book">Book Now</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO PARALLAX -->
+  <section class="parallax-section" id="home" style="background-image: url('Assets/Range.png');">
+    <div class="parallax-overlay"></div>
+    <div class="container parallax-content">
+      <i class="fas fa-car section-icon fade-in"></i>
+      <h1 class="fade-in">Precision. <span style="color: #FF6B35;">Performance.</span> Perfection.</h1>
+      <p class="fade-in" style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.2rem; opacity: 0.9;">
+        Expert car care with transparent pricing. Book your service in 60 seconds.
+      </p>
+      <a href="#book" class="btn" style="display: inline-block; padding: 16px 40px; background: var(--accent); color: white; text-decoration: none; border-radius: 50px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">Book Service</a>
+    </div>
+  </section>
+
+  <!-- SERVICES WITH TABS -->
+  <section class="parallax-section" style="background: var(--bg-primary); padding: 80px 0;">
+    <div class="container">
+      <i class="fas fa-tools section-icon fade-in"></i>
+      <h2 class="fade-in" style="text-align: center; color: var(--text-primary); margin-bottom: 20px;">Our Services</h2>
+      <p class="fade-in" style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: 0 auto 40px;">
+        We treat every vehicle like a masterpiece. Choose your service below.
+      </p>
+
+      <div class="tabs fade-in">
+        <div class="tab active" data-tab="all">All Services</div>
+        <div class="tab" data-tab="maintenance">Maintenance</div>
+        <div class="tab" data-tab="performance">Performance</div>
+      </div>
+
+      <div class="tab-content active" id="all">
+        <div class="services-grid">
+          <div class="service-card fade-in">
+            <i class="fas fa-oil-can"></i>
+            <h3>Oil Change</h3>
+            <span class="price">KSh 2,500</span>
+            <p>Full synthetic oil + filter. Done in 30 mins.</p>
+          </div>
+          <div class="service-card fade-in">
+            <i class="fas fa-car-side"></i>
+            <h3>Brake Service</h3>
+            <span class="price">KSh 8,000</span>
+            <p>Pad replacement, rotor check, fluid top-up.</p>
+          </div>
+          <div class="service-card fade-in">
+            <i class="fas fa-cogs"></i>
+            <h3>Engine Tune-Up</h3>
+            <span class="price">KSh 15,000</span>
+            <p>Spark plugs, filters, diagnostics. Restore power.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="maintenance">
+        <div class="services-grid">
+          <div class="service-card fade-in">
+            <i class="fas fa-oil-can"></i>
+            <h3>Oil Change</h3>
+            <span class="price">KSh 2,500</span>
+            <p>Full synthetic oil + filter. Done in 30 mins.</p>
+          </div>
+          <div class="service-card fade-in">
+            <i class="fas fa-sync"></i>
+            <h3>Tire Rotation</h3>
+            <span class="price">KSh 2,000</span>
+            <p>Extend tire life and improve handling.</p>
+          </div>
+          <div class="service-card fade-in">
+            <i class="fas fa-tint"></i>
+            <h3>Fluid Check</h3>
+            <span class="price">KSh 1,500</span>
+            <p>Brake, coolant, transmission, and washer fluid.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="performance">
+        <div class="services-grid">
+          <div class="service-card fade-in">
+            <i class="fas fa-cogs"></i>
+            <h3>Engine Tune-Up</h3>
+            <span class="price">KSh 15,000</span>
+            <p>Spark plugs, filters, diagnostics. Restore power.</p>
+          </div>
+          <div class="service-card fade-in">
+            <i class="fas fa-fan"></i>
+            <h3>AC Service</h3>
+            <span class="price">KSh 5,500</span>
+            <p>Recharge, leak test, cabin filter replacement.</p>
+          </div>
+          <div class="service-card fade-in">
+            <i class="fas fa-bolt"></i>
+            <h3>Electrical Diagnostics</h3>
+            <span class="price">KSh 4,000</span>
+            <p>Battery, alternator, starter, and wiring check.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="parallax-section" id="book" style="background: var(--bg-secondary);">
+    <div class="container">
+      <i class="far fa-calendar-check section-icon fade-in"></i>
+      <h2 class="fade-in" style="text-align: center; color: var(--text-primary); margin-bottom: 20px;">Schedule Your Service</h2>
+      <p class="fade-in" style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: 0 auto 40px;">
+        Pick your service, choose a time, and we’ll handle the rest.
+      </p>
+
+      <div class="booking-container glass-card fade-in">
+        <form id="booking-form">
+          <div class="form-group">
+            <label for="service">Service</label>
+            <select id="service" required>
+              <option value="">-- Select Service --</option>
+              <option value="Oil Change">Oil Change (KSh 2,500)</option>
+              <option value="Brake Service">Brake Service (KSh 8,000)</option>
+              <option value="Engine Tune-Up">Engine Tune-Up (KSh 15,000)</option>
+              <option value="Tire Rotation">Tire Rotation (KSh 2,000)</option>
+              <option value="AC Service">AC Service (KSh 5,500)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="date">Date</label>
+            <input type="date" id="date" required>
+          </div>
+
+          <div class="form-group">
+            <label>Time</label>
+            <div class="time-slots" id="time-slots">
+              <!-- JS will populate -->
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder="e.g. 07XX XXX XXX" required>
+          </div>
+
+          <div class="form-group">
+            <label for="car">Car (Make, Model, Year)</label>
+            <input type="text" id="car" placeholder="e.g. Toyota Harrier 2018">
+          </div>
+
+          <button type="submit">CONFIRM BOOKING</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="parallax-section" style="background-image: url('Assets/car\ review\ \(2\).png');">
+    <div class="parallax-overlay"></div>
+    <div class="container parallax-content">
+      <i class="fas fa-camera section-icon fade-in"></i>
+      <h2 class="fade-in">Our Garage & Work</h2>
+      <p class="fade-in" style="max-width: 700px; margin: 0 auto 40px; font-size: 1.1rem; color: #FF6B35; font-weight: 600;">
+        Clean tools. Expert hands. Shiny results. See the TurboTune difference.
+      </p>
+      <div class="gallery-grid">
+        <div class="gallery-item fade-in">
+          <img src="Assets/garage interior.jpg" alt="Garage Interior">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="Assets/young-african.webp" alt="Mechanic Working">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="Assets/customer car images.jpeg" alt="Customer Care">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS WITH TABS -->
+  <section class="parallax-section" style="background: var(--bg-primary); padding: 80px 0;">
+    <div class="container">
+      <i class="fas fa-star section-icon fade-in"></i>
+      <h2 class="fade-in" style="text-align: center; color: var(--text-primary); margin-bottom: 20px;">Customer Reviews</h2>
+      <p class="fade-in" style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: 0 auto 40px;">
+        Hear what drivers just like you are saying about TurboTune.
+      </p>
+
+      <div class="tabs fade-in">
+        <div class="tab active" data-tab="reviews">All Reviews</div>
+        <div class="tab" data-tab="google">Google</div>
+        <div class="tab" data-tab="facebook">Facebook</div>
+      </div>
+
+      <div class="tab-content active" id="reviews">
+        <div class="testimonial-card fade-in">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>“I’ve been to many garages in Nairobi, but TurboTune is on another level. They found an issue my previous mechanic missed — and didn’t overcharge me. Honest, skilled, and fast.”</p>
+          <p class="testimonial-author">— Wanjiru M., Westlands</p>
+        </div>
+      </div>
+
+      <div class="tab-content" id="google">
+        <div class="testimonial-card fade-in">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>“5 stars isn’t enough! Took my BMW in for a check-up and they treated it like a race car. Explained everything clearly. Will never go anywhere else.”</p>
+          <p class="testimonial-author">— Brian K., Karen</p>
+        </div>
+      </div>
+
+      <div class="tab-content" id="facebook">
+        <div class="testimonial-card fade-in">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <p>“Fixed my AC in under an hour when another garage said it would take 3 days. Reasonable price and super friendly staff. Highly recommend!”</p>
+          <p class="testimonial-author">— Amina R., Kilimani</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="parallax-section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <i class="fas fa-map-marker-alt section-icon fade-in"></i>
+      <h2 class="fade-in" style="text-align: center; color: var(--text-primary); margin-bottom: 20px;">Visit Us</h2>
+      <p class="fade-in" style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: 0 auto 40px;">
+        ABC Plaza, Mombasa Road, Nairobi<br>
+        Mon-Sat: 8AM–6PM | Sun: Closed
+      </p>
+      <div style="height: 400px; border-radius: 16px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1);" class="fade-in">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.7687911586665!2d36.81760437569839!3d-1.3227717359029576!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1173f05728c3%3A0x4f4f4f4f4f4f4f4f!2sNairobi!5e0!3m2!1sen!2ske!4v1710000000000!5m2!1sen!2ske" 
+          width="100%" 
+          height="100%" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>TurboTune Pro</h3>
+          <p>Family-owned. Customer-first. Quality guaranteed. Serving Nairobi since 2010.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#book">Book Service</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="tel:+254700000000">📞 0700 000 000</a></li>
+            <li><a href="mailto:hello@turbotune.co.ke">✉️ hello@turbotune.co.ke</a></li>
+            <li>Mombasa Road, Nairobi</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2025 TurboTune Pro. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP BUTTON -->
+  <a href="https://wa.me/254700000000?text=Hello%20TurboTune%20Pro%2C%20I%20need%20help%20booking%20a%20service!" 
+     class="whatsapp_float" 
+     target="_blank" 
+     aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- CONFIRMATION MODAL -->
+  <div class="modal" id="confirmation-modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>✅ Booking Confirmed!</h2>
+      <p id="confirmation-details">Thank you! Your service is scheduled.</p>
+      <p>We’ll send a confirmation SMS shortly. See you soon!</p>
+      <button class="btn" id="close-confirmation">Got It!</button>
+    </div>
+  </div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
